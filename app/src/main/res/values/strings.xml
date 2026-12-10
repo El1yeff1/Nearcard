@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nearcard</string>
+    <string name="service_description">Nearcard vizit kartı</string>
+    <string name="service_aid_group">Linkinizi NFC ilə paylaşır</string>
+
+    <string name="edit">Düzəlt</string>
+    <string name="back">Geri</string>
+    <string name="save">Yadda saxla</string>
+    <string name="cancel">Ləğv et</string>
+    <string name="delete">Sil</string>
+    <string name="done">Hazırdır</string>
+
+    <string name="status_ready">Paylaşım aktivdir</string>
+    <string name="status_ready_hint">Telefonun arxasını digər telefonun arxasına yaxınlaşdırın. Ekran açıq qalsın.</string>
+    <string name="status_paused">Paylaşım dayandırılıb</string>
+    <string name="status_paused_hint">Kart hazırda oxunmur. Aşağıdan yenidən aça bilərsiniz.</string>
+    <string name="status_nfc_off">NFC söndürülüb</string>
+    <string name="status_nfc_off_hint">Kartın işləməsi üçün NFC-ni ayarlardan yandırın. Bu bir neçə saniyə çəkir.</string>
+    <string name="status_no_nfc">Bu telefonda NFC yoxdur</string>
+    <string name="status_no_nfc_hint">Narahat olmayın, linkinizi QR kod ilə paylaşa bilərsiniz.</string>
+    <string name="status_no_link">Hələ link yoxdur</string>
+    <string name="status_no_link_hint">Paylaşmaq istədiyiniz hesabı əlavə edin, məsələn LinkedIn.</string>
+    <string name="open_nfc_settings">NFC ayarlarını aç</string>
+    <string name="add_first_link">Link əlavə et</string>
+
+    <string name="share_toggle">NFC ilə paylaş</string>
+    <string name="show_qr">QR kod</string>
+    <string name="links_header">LİNKLƏR</string>
+    <string name="qr_row_hint">NFC-si olmayan telefonlar üçün</string>
+    <string name="links">Linklər</string>
+    <string name="links_hint">Toxunduğunuz link karta yazılır.</string>
+    <string name="active">Aktiv</string>
+    <string name="add">Əlavə et</string>
+
+    <string name="placeholder_name">Adınız</string>
+    <string name="placeholder_title">Vəzifə · Şirkət</string>
+    <string name="no_active_link">Link seçilməyib</string>
+    <string name="setup_card">Kartını qur</string>
+
+    <string name="tap_done">Kart paylaşıldı</string>
+    <string name="tap_done_hint">Qarşı tərəfdə linkiniz açılır</string>
+
+    <string name="qr_title">QR kod</string>
+    <string name="qr_hint">NFC-si olmayan telefon kamerası ilə buna baxsın.</string>
+
+    <string name="profile">Profil</string>
+    <string name="photo_add">Şəkil əlavə et</string>
+    <string name="photo_change">Şəkli dəyiş</string>
+    <string name="photo_remove">Şəkli sil</string>
+    <string name="field_name">Ad və soyad</string>
+    <string name="field_title">Vəzifə</string>
+    <string name="field_company">Şirkət</string>
+
+    <string name="new_link">Yeni link</string>
+    <string name="edit_link">Linki düzəlt</string>
+    <string name="link_input_username">İstifadəçi adı və ya link</string>
+    <string name="link_input_phone">Telefon nömrəsi</string>
+    <string name="link_input_url">Link</string>
+    <string name="link_label">Ad (məsələn, Portfolio)</string>
+    <string name="link_preview">Açılacaq link</string>
+    <string name="error_empty">Bu sahə boş qala bilməz.</string>
+    <string name="error_invalid">Bu link və ya ad düzgün görünmür.</string>
+    <string name="error_wrong_platform">Bu, %1$s linki deyil.</string>
+    <string name="error_too_long">Link çox uzundur.</string>
+
+    <string name="footer">İnternet, hesab və izləmə yoxdur. Hər şey yalnız bu telefonda saxlanılır.</string>
+</resources>

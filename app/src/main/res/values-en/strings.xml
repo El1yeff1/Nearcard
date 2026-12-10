@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">Nearcard business card</string>
+    <string name="service_aid_group">Shares your link over NFC</string>
+
+    <string name="edit">Edit</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="done">Done</string>
+
+    <string name="status_ready">Sharing is on</string>
+    <string name="status_ready_hint">Hold the back of your phone to the back of the other phone. Keep the screen on.</string>
+    <string name="status_paused">Sharing is paused</string>
+    <string name="status_paused_hint">The card can\'t be read right now. Turn it back on below.</string>
+    <string name="status_nfc_off">NFC is off</string>
+    <string name="status_nfc_off_hint">Turn on NFC in settings so the card can be read. It only takes a moment.</string>
+    <string name="status_no_nfc">This phone has no NFC</string>
+    <string name="status_no_nfc_hint">No problem, you can share your link with the QR code.</string>
+    <string name="status_no_link">No link yet</string>
+    <string name="status_no_link_hint">Add the account you want to share, for example LinkedIn.</string>
+    <string name="open_nfc_settings">Open NFC settings</string>
+    <string name="add_first_link">Add a link</string>
+
+    <string name="share_toggle">Share over NFC</string>
+    <string name="show_qr">QR code</string>
+    <string name="links_header">LINKS</string>
+    <string name="qr_row_hint">For phones without NFC</string>
+    <string name="links">Links</string>
+    <string name="links_hint">The link you tap is the one the card shares.</string>
+    <string name="active">Active</string>
+    <string name="add">Add</string>
+
+    <string name="placeholder_name">Your name</string>
+    <string name="placeholder_title">Title · Company</string>
+    <string name="no_active_link">No link selected</string>
+    <string name="setup_card">Set up your card</string>
+
+    <string name="tap_done">Card shared</string>
+    <string name="tap_done_hint">Your link is opening on their phone</string>
+
+    <string name="qr_title">QR code</string>
+    <string name="qr_hint">Phones without NFC can scan this with the camera.</string>
+
+    <string name="profile">Profile</string>
+    <string name="photo_add">Add photo</string>
+    <string name="photo_change">Change photo</string>
+    <string name="photo_remove">Remove photo</string>
+    <string name="field_name">Full name</string>
+    <string name="field_title">Title</string>
+    <string name="field_company">Company</string>
+
+    <string name="new_link">New link</string>
+    <string name="edit_link">Edit link</string>
+    <string name="link_input_username">Username or link</string>
+    <string name="link_input_phone">Phone number</string>
+    <string name="link_input_url">Link</string>
+    <string name="link_label">Name (for example, Portfolio)</string>
+    <string name="link_preview">Opens</string>
+    <string name="error_empty">This field can\'t be empty.</string>
+    <string name="error_invalid">This link or username doesn\'t look right.</string>
+    <string name="error_wrong_platform">This link isn\'t a %1$s link.</string>
+    <string name="error_too_long">The link is too long.</string>
+
+    <string name="footer">No internet, no accounts, no tracking. Everything stays on this phone.</string>
+</resources>
