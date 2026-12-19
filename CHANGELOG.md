@@ -13,3 +13,4 @@ First release.
 - QR code fallback.
 - Azerbaijani and English UI, light and dark themes, adaptive icon.
 - Local-only storage, no internet permission.
+
