@@ -27,3 +27,4 @@ enum class Platform(
         fun fromKey(key: String?): Platform = entries.firstOrNull { it.key == key } ?: CUSTOM
     }
 }
+
