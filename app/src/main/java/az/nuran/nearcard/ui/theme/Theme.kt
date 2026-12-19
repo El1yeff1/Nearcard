@@ -106,3 +106,4 @@ fun NearcardTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable ()
         MaterialTheme(colorScheme = scheme, typography = NearcardTypography, content = content)
     }
 }
+
