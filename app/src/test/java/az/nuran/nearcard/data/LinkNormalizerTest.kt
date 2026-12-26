@@ -43,6 +43,15 @@ class LinkNormalizerTest {
     }
 
     @Test
+    fun hostRules() {
+        assertEquals("https://az.linkedin.com/in/nuran", ok(Platform.LINKEDIN, "https://az.linkedin.com/in/nuran"))
+        assertEquals("https://twitter.com/nuran", ok(Platform.X, "twitter.com/nuran"))
+        assertEquals("https://example.com:8443/a", ok(Platform.WEBSITE, "https://example.com:8443/a"))
+        // A look-alike domain must not pass as the real platform.
+        assertEquals(Reason.WRONG_PLATFORM, err(Platform.GITHUB, "https://github.com.evil.com/nuran"))
+    }
+
+    @Test
     fun display() {
         assertEquals("linkedin.com/in/nuran", LinkNormalizer.display("https://www.linkedin.com/in/nuran/"))
     }
